@@ -1,0 +1,12 @@
+{
+  "permissions": {
+    "allow": [
+      "mcp__028775a4-2154-4e3a-9348-2c53981fadf4__get_design_context",
+      "mcp__028775a4-2154-4e3a-9348-2c53981fadf4__get_screenshot",
+      "mcp__Claude_in_Chrome__tabs_context_mcp",
+      "Bash(npm run *)",
+      "Bash(npx tsc *)",
+      "mcp__Claude_Preview__preview_start"
+    ]
+  }
+}
